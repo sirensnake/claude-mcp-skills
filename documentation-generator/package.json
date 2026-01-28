@@ -1,0 +1,17 @@
+{
+  "name": "documentation-generator",
+  "version": "1.0.0",
+  "description": "MCP Server génération documentation technique",
+  "main": "build/index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4"
+  },
+  "devDependencies": {
+    "@types/node": "^20.17.10",
+    "typescript": "^5.7.2"
+  }
+}

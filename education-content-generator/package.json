@@ -1,0 +1,22 @@
+{
+  "name": "education-content-generator",
+  "version": "1.0.0",
+  "description": "MCP Server pour génération contenu pédagogique (flashcards, quiz, mindmaps)",
+  "main": "build/index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "test": "node build/index.js"
+  },
+  "keywords": ["mcp", "education", "flashcards", "certifications"],
+  "author": "Guillaume",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4"
+  },
+  "devDependencies": {
+    "@types/node": "^20.17.10",
+    "typescript": "^5.7.2"
+  }
+}
