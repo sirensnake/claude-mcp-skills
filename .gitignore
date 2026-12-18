@@ -28,3 +28,7 @@ coverage/
 # Temporary
 *.tmp
 .cache/
+
+# Sauvegardes locales
+*.backup
+*.bak
